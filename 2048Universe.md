@@ -2,6 +2,7 @@
 2026학년도 2학기 객체지향프로그래밍 과제 및 최종 프로젝트
 
 ---
+
 ## 🌌 Final Project | 2048 UNIVERSE
 > 작은 달에서 블랙홀까지, 나만의 우주를 완성하는 2048 게임
 
@@ -33,4 +34,5 @@
 `HTML` `CSS` `JavaScript` `VS Code` `GitHub Pages`
 
 ---
+
 ## 📚 Weekly Assignments
